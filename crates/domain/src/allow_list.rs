@@ -32,6 +32,7 @@ pub fn rule(namespaces: Vec<String>, kinds: Vec<ResourceKind>, effect: Effect) -
         namespaces,
         kinds,
         scopes: Default::default(),
+        patterned: Default::default(),
         effect,
     }
 }
