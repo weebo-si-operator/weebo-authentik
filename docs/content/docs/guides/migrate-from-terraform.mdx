@@ -142,7 +142,8 @@ importer --authentik-url https://login.example.com --instance-ref main \
 ```
 
 It is safe to re-run: a CR already bound to its object is skipped, one
-left paused by an interrupted run is finished. A CR that already exists
+left paused by an interrupted run is finished (its spec in the cluster is
+kept, only its status is seeded). A CR that already exists
 in the cluster but is bound to nothing yet is refused — the operator may
 be creating its object right now; delete it, or pass `--force` to take it
 over.
