@@ -2,6 +2,19 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.27.0](https://github.com/weebo-si-operator/weebo-authentik/compare/25079f3abeebcb4c969256bc87752de783383134..v0.27.0) - 2026-12-14
+#### Bug Fixes
+- (**deps**) in-range bump - ([7afd538](https://github.com/weebo-si-operator/weebo-authentik/commit/7afd5384acd8646030c9ea4f0ac1efc2778278a0)) - Max Batleforc, Claude Opus 5.5
+#### Build system
+- ![BREAKING](https://img.shields.io/badge/BREAKING-red) (**deps**) move to weebo-operator-kit v0.38.0 (#38) - ([c96bdef](https://github.com/weebo-si-operator/weebo-authentik/commit/c96bdef637eed7d0b510917187b31915c228b29b)) - Maxime, Claude Opus 5.5
+#### Miscellaneous Chores
+- (**deps**) weebo-operator-kit v0.34.0 (allow-list patterns per dimension) - ([eed52f7](https://github.com/weebo-si-operator/weebo-authentik/commit/eed52f734f7965ba4e23288e301a638e5a4e1220)) - Max Batleforc, Claude Fable 5.2
+- (**deps**) drop unused dependencies, clear cargo warnings - ([a3071c3](https://github.com/weebo-si-operator/weebo-authentik/commit/a3071c3ddab130d665acf250154f783527b217db)) - Max Batleforc, Claude Opus 5.5
+- (**deps**) weebo-operator-kit v0.33.0 (kube 5, k8s-openapi 0.29) - ([5a1f431](https://github.com/weebo-si-operator/weebo-authentik/commit/5a1f431450602d640e58e965e5c3610f674f6c9e)) - Max Batleforc, Claude Opus 5.5
+- (**deps**) mise upgrade - ([25079f3](https://github.com/weebo-si-operator/weebo-authentik/commit/25079f3abeebcb4c969256bc87752de783383134)) - Max Batleforc, Claude Opus 5.5
+
+- - -
+
 ## [v0.26.0](https://github.com/weebo-si-operator/weebo-authentik/compare/5002d3be742e7bf10c10bb962f02474b9c134a0b..v0.26.0) - 2026-11-22
 #### Features
 - (**application**) metaLaunchUrl - ([5002d3b](https://github.com/weebo-si-operator/weebo-authentik/commit/5002d3be742e7bf10c10bb962f02474b9c134a0b)) - Max Batleforc, Claude Opus 5.5 (1M context)
