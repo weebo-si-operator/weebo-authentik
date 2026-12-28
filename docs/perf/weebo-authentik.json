@@ -1,29 +1,29 @@
 {
   "label": "weebo-authentik",
-  "startup_secs": 0.101680952,
-  "shutdown_secs": 0.00991053,
+  "startup_secs": 0.101502217,
+  "shutdown_secs": 0.01495563,
   "background_api_requests_per_min": 20.0,
   "phases": [
     {
       "name": "startup",
       "kind": "idle",
-      "wall_secs": 30.063784372,
+      "wall_secs": 30.040108874,
       "usage": {
         "samples": 121,
-        "rss_peak_mib": 18.21875,
-        "rss_median_mib": 18.21875,
+        "rss_peak_mib": 21.703125,
+        "rss_median_mib": 21.63671875,
         "cpu_seconds": 0.01,
-        "cpu_mean_millicores": 0.33333185675098537,
-        "cpu_peak_millicores": 39.9556825952699,
-        "rss_slope_mib_per_min": 0.13717710861515078,
-        "fds_max": 28,
+        "cpu_mean_millicores": 0.3333375036410626,
+        "cpu_peak_millicores": 39.93889987341766,
+        "rss_slope_mib_per_min": -0.253713125418463,
+        "fds_max": 25,
         "threads_max": 5
       },
       "reconciles": 1.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": 0.00475,
-      "api_requests": 18.97873854266667,
-      "api_requests_per_min": 37.87694517994729,
+      "api_requests": 17.986630375333334,
+      "api_requests_per_min": 35.925230066461445,
       "api_top": [
         [
           "PUT leases",
@@ -38,15 +38,15 @@
           2.0
         ],
         [
-          "PATCH authentikinstances",
-          2.0
-        ],
-        [
           "GET endpoints",
           1.0
         ],
         [
           "GET endpointslices",
+          1.0
+        ],
+        [
+          "PATCH authentikinstances",
           1.0
         ],
         [
@@ -60,23 +60,23 @@
     {
       "name": "warm-up burst",
       "kind": "load",
-      "wall_secs": 2.527132345,
+      "wall_secs": 5.87415818,
       "usage": {
-        "samples": 10,
-        "rss_peak_mib": 26.71484375,
-        "rss_median_mib": 26.26953125,
-        "cpu_seconds": 2.83,
-        "cpu_mean_millicores": 1257.6289784707226,
-        "cpu_peak_millicores": 1639.3936276425818,
-        "rss_slope_mib_per_min": 91.12269444415098,
-        "fds_max": 35,
+        "samples": 23,
+        "rss_peak_mib": 28.703125,
+        "rss_median_mib": 27.79296875,
+        "cpu_seconds": 0.63,
+        "cpu_mean_millicores": 114.54533502260406,
+        "cpu_peak_millicores": 199.79216979163348,
+        "rss_slope_mib_per_min": 26.059209083059887,
+        "fds_max": 36,
         "threads_max": 5
       },
       "reconciles": 200.0,
       "reconcile_errors": 0.0,
-      "reconcile_p95_secs": 0.03214285714285715,
-      "api_requests": 1200.1576225516667,
-      "api_requests_per_min": 28494.533535440936,
+      "reconcile_p95_secs": 0.09947643979057592,
+      "api_requests": 1203.0419472733333,
+      "api_requests_per_min": 12288.146594717678,
       "api_top": [
         [
           "PATCH authentikgroups",
@@ -100,40 +100,40 @@
         ],
         [
           "LIST authentikgroups",
-          5.0
-        ],
-        [
-          "GET ",
-          1.0
+          12.0
         ],
         [
           "PUT leases",
+          2.0
+        ],
+        [
+          "GET endpoints",
           1.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 2.478567923
+      "convergence_secs": 5.833797395
     },
     {
       "name": "warm-up churn",
       "kind": "load",
-      "wall_secs": 1.7711339069999998,
+      "wall_secs": 5.534675932,
       "usage": {
-        "samples": 7,
-        "rss_peak_mib": 27.28515625,
-        "rss_median_mib": 27.1484375,
-        "cpu_seconds": 2.53,
-        "cpu_mean_millicores": 1704.478735349754,
-        "cpu_peak_millicores": 1843.8663369427468,
-        "rss_slope_mib_per_min": 22.46474054500072,
-        "fds_max": 35,
+        "samples": 23,
+        "rss_peak_mib": 29.73046875,
+        "rss_median_mib": 29.5859375,
+        "cpu_seconds": 0.58,
+        "cpu_mean_millicores": 106.02210557318384,
+        "cpu_peak_millicores": 240.22391559441274,
+        "rss_slope_mib_per_min": 4.887090981824874,
+        "fds_max": 37,
         "threads_max": 5
       },
       "reconciles": 200.0,
       "reconcile_errors": 0.0,
-      "reconcile_p95_secs": 0.04285714285714286,
-      "api_requests": 598.409622031,
-      "api_requests_per_min": 20272.085120134285,
+      "reconcile_p95_secs": 0.09947643979057592,
+      "api_requests": 600.1551080226667,
+      "api_requests_per_min": 6506.127354840042,
       "api_top": [
         [
           "PATCH authentikgroups",
@@ -149,32 +149,40 @@
         ],
         [
           "LIST authentikgroups",
-          3.0
+          11.0
+        ],
+        [
+          "GET leases",
+          1.0
+        ],
+        [
+          "PUT leases",
+          1.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 1.721277312
+      "convergence_secs": 5.487208454
     },
     {
       "name": "warm-up delete",
       "kind": "load",
-      "wall_secs": 2.221132603,
+      "wall_secs": 5.485026465,
       "usage": {
-        "samples": 9,
-        "rss_peak_mib": 28.125,
-        "rss_median_mib": 27.9375,
-        "cpu_seconds": 2.759999999999999,
-        "cpu_mean_millicores": 1380.3150576020546,
-        "cpu_peak_millicores": 1768.6742364021302,
-        "rss_slope_mib_per_min": 19.258882724758802,
-        "fds_max": 38,
+        "samples": 22,
+        "rss_peak_mib": 30.546875,
+        "rss_median_mib": 30.48046875,
+        "cpu_seconds": 0.51,
+        "cpu_mean_millicores": 97.14233597885044,
+        "cpu_peak_millicores": 159.82721080240168,
+        "rss_slope_mib_per_min": 6.446815676655765,
+        "fds_max": 33,
         "threads_max": 5
       },
       "reconciles": 0.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": null,
-      "api_requests": 801.2596224656667,
-      "api_requests_per_min": 21644.622785243046,
+      "api_requests": 804.171657845,
+      "api_requests_per_min": 8796.730476796343,
       "api_top": [
         [
           "POST events",
@@ -194,35 +202,35 @@
         ],
         [
           "LIST authentikgroups",
-          4.0
+          5.0
+        ],
+        [
+          "PUT leases",
+          2.0
         ],
         [
           "GET ",
           1.0
         ],
         [
-          "GET leases",
-          1.0
-        ],
-        [
-          "PUT leases",
+          "GET endpoints",
           1.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 2.152619323
+      "convergence_secs": 5.443363739
     },
     {
       "name": "baseline",
       "kind": "idle",
-      "wall_secs": 30.050359159,
+      "wall_secs": 30.042977285,
       "usage": {
         "samples": 120,
-        "rss_peak_mib": 28.125,
-        "rss_median_mib": 28.125,
-        "cpu_seconds": 0.010000000000001563,
-        "cpu_mean_millicores": 0.3361361248808976,
-        "cpu_peak_millicores": 39.919426151229494,
+        "rss_peak_mib": 30.546875,
+        "rss_median_mib": 30.546875,
+        "cpu_seconds": 0.0,
+        "cpu_mean_millicores": 0.0,
+        "cpu_peak_millicores": 0.0,
         "rss_slope_mib_per_min": 0.0,
         "fds_max": 33,
         "threads_max": 5
@@ -230,8 +238,8 @@
       "reconciles": 0.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": null,
-      "api_requests": 15.983213613666667,
-      "api_requests_per_min": 31.912857072551304,
+      "api_requests": 15.985674238333335,
+      "api_requests_per_min": 31.925612604942593,
       "api_top": [
         [
           "PUT leases",
@@ -260,23 +268,23 @@
     {
       "name": "cycle burst",
       "kind": "load",
-      "wall_secs": 2.049862533,
+      "wall_secs": 5.395813369,
       "usage": {
-        "samples": 9,
-        "rss_peak_mib": 29.5859375,
-        "rss_median_mib": 29.2578125,
-        "cpu_seconds": 2.959999999999999,
-        "cpu_mean_millicores": 1489.4563588350914,
-        "cpu_peak_millicores": 1639.1299629287178,
-        "rss_slope_mib_per_min": 50.52617196064584,
-        "fds_max": 36,
+        "samples": 22,
+        "rss_peak_mib": 32.02734375,
+        "rss_median_mib": 31.7421875,
+        "cpu_seconds": 0.6399999999999999,
+        "cpu_mean_millicores": 122.17767254566478,
+        "cpu_peak_millicores": 210.13367548699284,
+        "rss_slope_mib_per_min": 18.261797674799826,
+        "fds_max": 34,
         "threads_max": 5
       },
       "reconciles": 200.0,
       "reconcile_errors": 0.0,
-      "reconcile_p95_secs": 0.03529411764705882,
-      "api_requests": 1198.316712489,
-      "api_requests_per_min": 35075.03629724618,
+      "reconcile_p95_secs": 0.0989637305699482,
+      "api_requests": 1202.2013955436666,
+      "api_requests_per_min": 13368.15764367109,
       "api_top": [
         [
           "PATCH authentikgroups",
@@ -300,32 +308,40 @@
         ],
         [
           "LIST authentikgroups",
-          4.0
+          11.0
+        ],
+        [
+          "GET endpoints",
+          1.0
+        ],
+        [
+          "GET endpointslices",
+          1.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 1.999961028
+      "convergence_secs": 5.354436031
     },
     {
       "name": "cycle loaded",
       "kind": "idle",
-      "wall_secs": 30.067087906,
+      "wall_secs": 30.042264767,
       "usage": {
-        "samples": 120,
-        "rss_peak_mib": 29.5859375,
-        "rss_median_mib": 29.5859375,
-        "cpu_seconds": 0.0,
-        "cpu_mean_millicores": 0.0,
-        "cpu_peak_millicores": 0.0,
+        "samples": 121,
+        "rss_peak_mib": 32.03515625,
+        "rss_median_mib": 32.03515625,
+        "cpu_seconds": 0.009999999999999787,
+        "cpu_mean_millicores": 0.33337953213542687,
+        "cpu_peak_millicores": 39.93433852296351,
         "rss_slope_mib_per_min": 0.0,
-        "fds_max": 31,
+        "fds_max": 33,
         "threads_max": 5
       },
       "reconciles": 0.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": null,
-      "api_requests": 15.977637364666666,
-      "api_requests_per_min": 31.883973761512703,
+      "api_requests": 15.985911744333334,
+      "api_requests_per_min": 31.926844134387164,
       "api_top": [
         [
           "PUT leases",
@@ -354,23 +370,23 @@
     {
       "name": "cycle churn",
       "kind": "load",
-      "wall_secs": 2.237453657,
+      "wall_secs": 5.479851175,
       "usage": {
-        "samples": 9,
-        "rss_peak_mib": 29.8828125,
-        "rss_median_mib": 29.84765625,
-        "cpu_seconds": 2.83,
-        "cpu_mean_millicores": 1422.1683199545923,
-        "cpu_peak_millicores": 1756.1061927632088,
-        "rss_slope_mib_per_min": 10.30665104988483,
-        "fds_max": 35,
+        "samples": 22,
+        "rss_peak_mib": 32.48828125,
+        "rss_median_mib": 32.44921875,
+        "cpu_seconds": 0.5299999999999998,
+        "cpu_mean_millicores": 100.95444399971025,
+        "cpu_peak_millicores": 159.80253073434966,
+        "rss_slope_mib_per_min": 1.772648080336086,
+        "fds_max": 33,
         "threads_max": 5
       },
       "reconciles": 200.0,
       "reconcile_errors": 0.0,
-      "reconcile_p95_secs": 0.04,
-      "api_requests": 601.2541821143334,
-      "api_requests_per_min": 16123.351120143445,
+      "reconcile_p95_secs": 0.0979591836734694,
+      "api_requests": 601.1733829416667,
+      "api_requests_per_min": 6582.369087149524,
       "api_top": [
         [
           "PATCH authentikgroups",
@@ -386,44 +402,40 @@
         ],
         [
           "LIST authentikgroups",
-          4.0
+          11.0
         ],
         [
-          "GET ",
-          1.0
+          "PUT leases",
+          2.0
         ],
         [
           "GET leases",
           1.0
-        ],
-        [
-          "PUT leases",
-          1.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 2.187902058
+      "convergence_secs": 5.43403301
     },
     {
       "name": "cycle delete",
       "kind": "load",
-      "wall_secs": 2.215484178,
+      "wall_secs": 10.308974581,
       "usage": {
-        "samples": 9,
-        "rss_peak_mib": 30.12890625,
-        "rss_median_mib": 30.01953125,
-        "cpu_seconds": 2.66,
-        "cpu_mean_millicores": 1330.0075996634246,
-        "cpu_peak_millicores": 1961.0295640534764,
-        "rss_slope_mib_per_min": 7.96713567817659,
-        "fds_max": 36,
+        "samples": 41,
+        "rss_peak_mib": 32.64453125,
+        "rss_median_mib": 32.57421875,
+        "cpu_seconds": 0.5800000000000001,
+        "cpu_mean_millicores": 58.003410478729,
+        "cpu_peak_millicores": 120.27790932617367,
+        "rss_slope_mib_per_min": 0.8385621004056097,
+        "fds_max": 34,
         "threads_max": 5
       },
       "reconciles": 0.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": null,
-      "api_requests": 800.261505274,
-      "api_requests_per_min": 21672.775095051933,
+      "api_requests": 804.5636751396667,
+      "api_requests_per_min": 4682.698568037143,
       "api_top": [
         [
           "POST events",
@@ -443,40 +455,44 @@
         ],
         [
           "LIST authentikgroups",
-          4.0
+          10.0
         ],
         [
-          "GET endpoints",
-          1.0
+          "PUT leases",
+          2.0
         ],
         [
-          "GET endpointslices",
+          "GET leases",
+          2.0
+        ],
+        [
+          "GET ",
           1.0
         ]
       ],
       "objects": 200,
-      "convergence_secs": 2.164953124
+      "convergence_secs": 10.267651671
     },
     {
       "name": "final",
       "kind": "idle",
-      "wall_secs": 30.051280402,
+      "wall_secs": 30.04361401,
       "usage": {
-        "samples": 120,
-        "rss_peak_mib": 30.12890625,
-        "rss_median_mib": 30.12890625,
-        "cpu_seconds": 0.010000000000001563,
-        "cpu_mean_millicores": 0.33614175864478074,
-        "cpu_peak_millicores": 39.919922710884194,
+        "samples": 121,
+        "rss_peak_mib": 32.64453125,
+        "rss_median_mib": 32.64453125,
+        "cpu_seconds": 0.0,
+        "cpu_mean_millicores": 0.0,
+        "cpu_peak_millicores": 0.0,
         "rss_slope_mib_per_min": 0.0,
-        "fds_max": 31,
+        "fds_max": 33,
         "threads_max": 5
       },
       "reconciles": 0.0,
       "reconcile_errors": 0.0,
       "reconcile_p95_secs": null,
-      "api_requests": 15.982906532666668,
-      "api_requests_per_min": 31.911265647642008,
+      "api_requests": 15.985461996666668,
+      "api_requests_per_min": 31.92451212696166,
       "api_top": [
         [
           "PUT leases",
@@ -503,6 +519,6 @@
       "convergence_secs": null
     }
   ],
-  "measured_at": "2026-10-18T16:18:42.834777569Z",
-  "kit_version": "0.16.0"
+  "measured_at": "2026-12-28T13:06:26.570197878Z",
+  "kit_version": "0.38.0"
 }
